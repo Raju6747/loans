@@ -1,2 +1,2 @@
-hi this is raju
-practicing git and git hub
+git config --global user.email "@pidyshettiraju@gmail.com"
+  git config --global user.name "Raju"
